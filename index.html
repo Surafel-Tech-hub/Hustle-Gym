@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hustle Gym</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.png">
+</head>
+<body>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<nav>
+  <a href="#home" class="nav-logo">
+    <div class="logo-mark">H</div>
+    <span class="logo-text">HUSTLE<span>.</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact" class="nav-cta">Join Now</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMenu()">Home</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#about" onclick="closeMenu()">About Us</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-wrapper">
+  <div class="hero-content">
+    <div class="hero-tag">Premium Fitness Experience</div>
+    <h1 class="hero-title">
+      No Limits.<br>
+      <em>Pure Hustle.</em>
+    </h1>
+    <p class="hero-sub">
+      Forge the body and mindset you've always wanted. Elite training, world-class coaches, and a community built on grit.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">
+        Start Your Journey
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#services" class="btn-ghost">
+        Explore Programs
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">12<span>+</span></div>
+        <div class="stat-label">Years Strong</div>
+      </div>
+      <div>
+        <div class="stat-num">5<span>K</span></div>
+        <div class="stat-label">Members</div>
+      </div>
+      <div>
+        <div class="stat-num">30<span>+</span></div>
+        <div class="stat-label">Expert Coaches</div>
+      </div>
+      <div>
+        <div class="stat-num">98<span>%</span></div>
+        <div class="stat-label">Success Rate</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image-col">
+    <div class="hero-image-wrap">
+      <img src="first_pic.jpg" alt="Hustle Gym Interior" class="hero-img">
+      <div class="hero-img-overlay"></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PROMO STRIP ═══════════════ -->
+<div class="promo-strip" aria-hidden="true">
+  <div class="promo-track">
+    <span class="promo-item">STRENGTH TRAINING</span>
+    <span class="promo-item">CARDIO BURN</span>
+    <span class="promo-item">MMA & BOXING</span>
+    <span class="promo-item">PERSONAL COACHING</span>
+    <span class="promo-item">YOGA & RECOVERY</span>
+    <span class="promo-item">NUTRITION PLANS</span>
+    <span class="promo-item">STRENGTH TRAINING</span>
+    <span class="promo-item">CARDIO BURN</span>
+    <span class="promo-item">MMA & BOXING</span>
+    <span class="promo-item">PERSONAL COACHING</span>
+    <span class="promo-item">YOGA & RECOVERY</span>
+    <span class="promo-item">NUTRITION PLANS</span>
+  </div>
+</div>
+
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Our Programs</h2>
+      </div>
+      <p class="section-desc">Every program is designed to push your boundaries and deliver real, measurable results.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🏋️</div>
+        <div class="service-name">Strength & Power</div>
+        <p class="service-desc">Progressive overload programs engineered to build raw strength and functional muscle. From beginner lifts to advanced periodization.</p>
+        <span class="service-badge">5 Days / Week</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🥊</div>
+        <div class="service-name">Combat Sports</div>
+        <p class="service-desc">MMA, boxing, and Muay Thai classes led by professional fighters. Improve discipline, coordination, and explosive power.</p>
+        <span class="service-badge">All Levels</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔥</div>
+        <div class="service-name">HIIT Cardio</div>
+        <p class="service-desc">High-intensity interval sessions designed to torch calories, boost metabolism, and improve cardiovascular endurance fast.</p>
+        <span class="service-badge">45 Min Sessions</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧘</div>
+        <div class="service-name">Yoga & Recovery</div>
+        <p class="service-desc">Mobility work, active recovery, and yoga sessions to keep you training hard without burning out. Balance is strength.</p>
+        <span class="service-badge">Daily Classes</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎯</div>
+        <div class="service-name">Personal Training</div>
+        <p class="service-desc">1-on-1 sessions with elite coaches tailored entirely to your goals. Faster progress, laser-focused accountability.</p>
+        <span class="service-badge">Custom Plans</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🥗</div>
+        <div class="service-name">Nutrition Coaching</div>
+        <p class="service-desc">Science-backed meal plans and macro guidance to fuel your performance and accelerate your transformation.</p>
+        <span class="service-badge">Monthly Check-ins</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-big-letter">H</div>
+        <div class="about-card">
+          <div class="about-card-num">2026</div>
+          <div class="about-card-label">Founded</div>
+        </div>
+      </div>
+      <div>
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Built on Grit</h2>
+        <p class="section-desc">Hustle was born from one belief: every person has untapped potential waiting to be unleashed. We built a gym where mediocrity has no place and effort is everything.</p>
+
+        <div class="about-values">
+          <div class="about-value">
+            <div class="value-line"></div>
+            <div>
+              <div class="value-title">Elite Equipment</div>
+              <p class="value-text">State-of-the-art machines, free weights, turf zones, and recovery suites — everything you need under one roof.</p>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="value-line"></div>
+            <div>
+              <div class="value-title">Proven Coaches</div>
+              <p class="value-text">Our trainers hold certifications from NASM, ACE, and CSCS. They've competed, coached champions, and transformed thousands of lives.</p>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="value-line"></div>
+            <div>
+              <div class="value-title">Real Community</div>
+              <p class="value-text">A culture of accountability, support, and grind. When you join Hustle, you gain a tribe that shows up for you every single day.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-row">
+          <div class="trainer-pill">
+            <div class="trainer-avatar">MK</div>
+            <div class="trainer-info">
+              <div class="trainer-name">Marcus King</div>
+              <div class="trainer-role">Head Coach</div>
+            </div>
+          </div>
+          <div class="trainer-pill">
+            <div class="trainer-avatar">SJ</div>
+            <div class="trainer-info">
+              <div class="trainer-name">Sara Jace</div>
+              <div class="trainer-role">Yoga Expert</div>
+            </div>
+          </div>
+          <div class="trainer-pill">
+            <div class="trainer-avatar">DV</div>
+            <div class="trainer-info">
+              <div class="trainer-name">Dev Vance</div>
+              <div class="trainer-role">Combat Coach</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-info">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Join the Hustle</h2>
+        <p class="section-desc">Ready to transform? Fill out the form and our team will get back to you within 24 hours to set up your free trial session.</p>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Location</div>
+            <div class="contact-detail-value">Bole, Addis Ababa Ethiopia</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Phone</div>
+            <div class="contact-detail-value">+251903783827</div>
+          </div>
+        </div>
+        <div class="contact-detail">  
+          <div class="contact-icon">✉</div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-value">surafeltad402020@gmail.com</div>
+          </div>
+        </div>
+
+        <div class="hours-grid">
+          <span class="hours-day">Mon – Fri</span><span class="hours-time">5am – 11pm</span>
+          <span class="hours-day">Saturday</span><span class="hours-time">6am – 10pm</span>
+          <span class="hours-day">Sunday</span><span class="hours-time">7am – 8pm</span>
+          <span class="hours-day">Holidays</span><span class="hours-time">8am – 6pm</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" name="name" placeholder="e.g. Surafel Tadesse">
+            </div>
+            <div class="form-group">
+              <label for="fage">Age</label>
+              <input type="number" id="fage" name="age" placeholder="e.g. 28" min="13" max="99">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" name="email" placeholder="email@gmail.com">
+          </div>
+          <div class="form-group">
+            <label for="fservice">Service Interested In</label>
+            <div class="select-wrap">
+              <select id="fservice" name="service">
+                <option value="" disabled selected>Choose a program...</option>
+                <option>Strength & Power Training</option>
+                <option>Combat Sports (MMA / Boxing)</option>
+                <option>HIIT Cardio</option>
+                <option>Yoga & Recovery</option>
+                <option>Personal Training</option>
+                <option>Nutrition Coaching</option>
+                <option>General Membership</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" placeholder="Tell us about your fitness goals, current experience, or any questions..."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">
+            Send Message
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <div class="success-msg" id="successMsg">✓ Message sent! We'll reach out within 24 hours.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <a href="#home" class="nav-logo" style="text-decoration:none;">
+          <div class="logo-mark" style="width:36px;height:36px;font-size:22px;">H</div>
+          <span class="logo-text" style="font-size:22px;">HUSTLE<span>.</span></span>
+        </a>
+        <p class="footer-copy" style="margin-top:0.5rem;">© 2026 Hustle Gym. All rights reserved.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
